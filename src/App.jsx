@@ -14,14 +14,21 @@ import { MapDemo3 } from './components/MapDemo3'
 import { Route, Routes } from 'react-router-dom'
 import { HotstarHome } from './components/hotstar/HotstarHome'
 import { HotstarMovies } from './components/hotstar/HotstarMovies'
+import { HotstarDashboard } from './components/hotstar/HotstarDashboard'
+import { NavBar } from './components/NavBar'
+import { Error404 } from './components/Error404'
 
 function App() {
 
   return (
     <div>
+      <NavBar></NavBar>
       <Routes>
+        <Route path='/' element={<HotstarDashboard></HotstarDashboard>}></Route>
         <Route path='/home' element={<HotstarHome></HotstarHome>}></Route>
         <Route path='/movies' element={<HotstarMovies></HotstarMovies>}></Route>
+        {/* <Route path='/*' element={<h1>Error 404</h1>}></Route> */}
+        <Route path='/*' element={<Error404/>}></Route>
       </Routes>
     </div>
   );

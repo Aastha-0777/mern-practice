@@ -1,0 +1,194 @@
+.spot-stage {
+  --fx: 18%;
+  --fy: 26%;
+
+  position: relative;
+  min-height: calc(100dvh - 58px);
+  width: 100%;
+  background-color: #000000;
+  color: #ffffff;
+  font-family: 'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  overflow: hidden;
+  user-select: none;
+  cursor: default;
+}
+
+.spot-stage *,
+.spot-stage *::before,
+.spot-stage *::after {
+  box-sizing: border-box;
+}
+
+/* Soft circular spotlight following the pointer */
+.spot-beam {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  background: radial-gradient(
+    circle 230px at var(--fx) var(--fy),
+    rgba(255, 255, 255, 0.12) 0%,
+    rgba(255, 255, 255, 0.04) 44%,
+    rgba(255, 255, 255, 0) 75%
+  );
+}
+
+/* Center typography masked to only appear cleanly inside the spotlight */
+.spot-reveal-layer {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  -webkit-mask-image: radial-gradient(
+    circle 215px at var(--fx) var(--fy),
+    #000000 0%,
+    rgba(0, 0, 0, 0.88) 38%,
+    rgba(0, 0, 0, 0.2) 68%,
+    rgba(0, 0, 0, 0.025) 100%
+  );
+  mask-image: radial-gradient(
+    circle 215px at var(--fx) var(--fy),
+    #000000 0%,
+    rgba(0, 0, 0, 0.88) 38%,
+    rgba(0, 0, 0, 0.2) 68%,
+    rgba(0, 0, 0, 0.025) 100%
+  );
+}
+
+/* Keep controls visible for keyboard Tab navigation */
+.spot-reveal-layer:focus-within {
+  -webkit-mask-image: none;
+  mask-image: none;
+}
+
+.spot-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  max-width: 460px;
+}
+
+.spot-eyebrow {
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.36em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.56);
+}
+
+.spot-stage .spot-code {
+  margin: 14px 0 18px;
+  font-family: inherit;
+  font-size: clamp(6rem, 20vw, 11.5rem);
+  font-weight: 200;
+  line-height: 0.9;
+  letter-spacing: -0.05em;
+  color: #ffffff;
+}
+
+.spot-rule {
+  width: 44px;
+  height: 1px;
+  margin-bottom: 18px;
+  background: rgba(255, 255, 255, 0.35);
+}
+
+.spot-stage .spot-message {
+  margin: 0 0 30px;
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.78);
+}
+
+.spot-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+
+.spot-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 42px;
+  padding: 10px 22px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.26);
+  background: transparent;
+  color: rgba(255, 255, 255, 0.88);
+  font-family: inherit;
+  font-size: 0.86rem;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  text-decoration: none;
+  cursor: pointer;
+  transition:
+    background-color 0.2s ease,
+    border-color 0.2s ease,
+    color 0.2s ease,
+    transform 0.15s ease;
+}
+
+.spot-link:hover {
+  border-color: #ffffff;
+  color: #ffffff;
+  transform: translateY(-1px);
+}
+
+.spot-link:active {
+  transform: translateY(0);
+}
+
+.spot-link-primary {
+  border-color: rgba(255, 255, 255, 0.85);
+  color: #ffffff;
+}
+
+.spot-link-primary:hover {
+  background-color: #ffffff;
+  color: #000000;
+}
+
+.spot-link:focus-visible {
+  outline: 2px solid #ffffff;
+  outline-offset: 3px;
+}
+
+/* Subtle bottom prompt before first pointer move */
+.spot-stage .spot-hint {
+  position: absolute;
+  left: 50%;
+  bottom: 24px;
+  z-index: 3;
+  transform: translateX(-50%);
+  margin: 0;
+  font-size: 0.75rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.34);
+  pointer-events: none;
+  transition: opacity 0.45s ease;
+}
+
+.spot-stage .spot-hint.is-hidden {
+  opacity: 0;
+}
+
+@media (hover: none) and (pointer: coarse) {
+  .spot-stage {
+    --fx: 50%;
+    --fy: 46%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .spot-link,
+  .spot-stage .spot-hint {
+    transition: none;
+  }
+}
