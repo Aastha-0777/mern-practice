@@ -12,7 +12,8 @@ export const NavBar = () => {
     <div className="collapse navbar-collapse" id="navbarNavAltMarkup">
       <div className="navbar-nav">
         <Link className="nav-link active" aria-current="page" to="/home">Home</Link>
-        <Link className="nav-link" to="/movies">Movies</Link>
+        <Link className="nav-link active" to="/movies">Movies</Link>
+        <Link className="nav-link active" to={"/shows/:name"}>Shows</Link>
       </div>
     </div>
   </div>
