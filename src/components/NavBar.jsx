@@ -14,6 +14,7 @@ export const NavBar = () => {
         <Link className="nav-link active" aria-current="page" to="/home">Home</Link>
         <Link className="nav-link active" to="/movies">Movies</Link>
         <Link className="nav-link active" to={"/shows/:name"}>Shows</Link>
+        <Link className="nav-link active" to={"/teams"}>Teams</Link>
       </div>
     </div>
   </div>

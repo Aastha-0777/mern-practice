@@ -19,6 +19,8 @@ import { NavBar } from './components/NavBar'
 import { Error404 } from './components/Error404'
 import { Watch } from './components/hotstar/Watch'
 import { HotstarShows } from './components/hotstar/HotstarShows'
+import { Teams } from './components/Teams'
+import { TeamDetails } from './components/TeamDetails'
 
 function App() {
 
@@ -33,6 +35,8 @@ function App() {
         {/* <Route path='/*' element={<h1>Error 404</h1>}></Route> */}
         <Route path='/*' element={<Error404/>}></Route>
         <Route path='/watch/:name' element={<Watch></Watch>}></Route>
+        <Route path='/teams' element={<Teams></Teams>}></Route>
+        <Route path='/teamDetails/:id' element={<TeamDetails></TeamDetails>}></Route>
       </Routes>
     </div>
   );
