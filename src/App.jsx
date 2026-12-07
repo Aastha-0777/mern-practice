@@ -21,6 +21,8 @@ import { Watch } from './components/hotstar/Watch'
 import { HotstarShows } from './components/hotstar/HotstarShows'
 import { Teams } from './components/Teams'
 import { TeamDetails } from './components/TeamDetails'
+import { UseStateDemo1 } from './components/UseStateDemo1'
+import { UseStateDemo2 } from './components/UseStateDemo2'
 
 function App() {
 
@@ -37,6 +39,8 @@ function App() {
         <Route path='/watch/:name' element={<Watch></Watch>}></Route>
         <Route path='/teams' element={<Teams></Teams>}></Route>
         <Route path='/teamDetails/:id' element={<TeamDetails></TeamDetails>}></Route>
+        <Route path='/usestatedemo1' element={<UseStateDemo1></UseStateDemo1>}></Route>
+        <Route path='/usestatedemo2' element={<UseStateDemo2/>}></Route>
       </Routes>
     </div>
   );
