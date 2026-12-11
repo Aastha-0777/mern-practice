@@ -23,7 +23,8 @@ import { Teams } from './components/Teams'
 import { TeamDetails } from './components/TeamDetails'
 import { UseStateDemo1 } from './components/UseStateDemo1'
 import { UseStateDemo2 } from './components/UseStateDemo2'
-import { StudentListUseState } from './components/hotstar/StudentListUseState'
+import { StudentListUseState } from './components/StudentListUseState'
+import { UseStateIP1 } from './components/UseStateIP1'
 
 function App() {
 
@@ -43,6 +44,7 @@ function App() {
         <Route path='/usestatedemo1' element={<UseStateDemo1></UseStateDemo1>}></Route>
         <Route path='/usestatedemo2' element={<UseStateDemo2/>}></Route>
         <Route path='/studentListUseState' element={<StudentListUseState/>}></Route>
+        <Route path='/usesateip1' element={<UseStateIP1/>}></Route>
       </Routes>
     </div>
   );

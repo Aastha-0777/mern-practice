@@ -24,16 +24,15 @@ export const StudentListUseState = () => {
         setStudents(students.filter((stu) => id !== stu.id));
   }
 
-  const sortOnAge = () => {
-    const stud = students.sort((a , b) => a.age - b.age)    
-    setStudents(stud);
+  const sortOnAge = () => {  
+    setStudents([...students.sort((a, b) => a.age - b.age)]);
   }
 
   return (
     <div style={{textAlign : 'center'}}>
         <h1>Student List Use State</h1>
+        <br />
         <button onClick={sortOnAge} className='btn btn-success'>Sort on Age</button>
-        <br></br>
         <br></br>
         <h2>{students.length === 0 && "No Records Found"}</h2>
         <br />

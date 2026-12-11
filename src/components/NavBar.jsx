@@ -18,6 +18,7 @@ export const NavBar = () => {
         <Link className='nav-link active' to={"/usestatedemo1"}>UseStateDemo1</Link>
         <Link className='nav-link active' to={"/usestatedemo2"}>UseStateDemo2</Link>
         <Link className='nav-link active' to={"/studentListUseState"}>studentListUseState</Link>
+        <Link className='nav-link active' to={"/usesateip1"}>usesateip1</Link>
       </div>
     </div>
   </div>
