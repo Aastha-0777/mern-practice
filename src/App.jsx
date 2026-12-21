@@ -25,6 +25,7 @@ import { UseStateDemo1 } from './components/UseStateDemo1'
 import { UseStateDemo2 } from './components/UseStateDemo2'
 import { StudentListUseState } from './components/StudentListUseState'
 import { UseStateIP1 } from './components/UseStateIP1'
+import { Employees } from './components/Employees'
 
 function App() {
 
@@ -45,6 +46,7 @@ function App() {
         <Route path='/usestatedemo2' element={<UseStateDemo2/>}></Route>
         <Route path='/studentListUseState' element={<StudentListUseState/>}></Route>
         <Route path='/usesateip1' element={<UseStateIP1/>}></Route>
+        <Route path='/employees' element={<Employees></Employees>}></Route>
       </Routes>
     </div>
   );
