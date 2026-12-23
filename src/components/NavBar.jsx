@@ -20,6 +20,8 @@ export const NavBar = () => {
         <Link className='nav-link active' to={"/studentListUseState"}>studentListUseState</Link>
         <Link className='nav-link active' to={"/usesateip1"}>usesateip1</Link>
         <Link className='nav-link active' to={"/employees"}>Employees</Link>
+        <Link className='nav-link active' to={"/table1"}>Table1</Link>
+        <Link className='nav-link active' to={"/table2"}>Table2</Link>
       </div>
     </div>
   </div>

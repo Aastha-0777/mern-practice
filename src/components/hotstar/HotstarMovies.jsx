@@ -1,5 +1,6 @@
 import React from 'react'
 import { Link } from 'react-router-dom'
+import { MyButton } from '../MyButton'
 
 export const HotstarMovies = () => {
   return (
@@ -16,6 +17,7 @@ export const HotstarMovies = () => {
             <Link to={'/watch/Spider-Man Brand New Day'}>Spider-Man Brand New Day</Link>
           </li>
         </ul>
+        <MyButton class={'btn btn-warning'} title={"Movies"}></MyButton>
     </div>
   )
 }
