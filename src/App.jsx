@@ -28,6 +28,7 @@ import { UseStateIP1 } from './components/UseStateIP1'
 import { Employees } from './components/Employees'
 import { Table1 } from './components/Table1'
 import { Table2 } from './components/Table2'
+import { StdMang } from './components/StdMang'
 
 function App() {
 
@@ -51,6 +52,7 @@ function App() {
         <Route path='/employees' element={<Employees></Employees>}></Route>
         <Route path='/table1' element={<Table1></Table1>}></Route>
         <Route path='/table2' element={<Table2/>}></Route>
+        <Route path='/studmanag' element={<StdMang/>}></Route>
       </Routes>
     </div>
   );
