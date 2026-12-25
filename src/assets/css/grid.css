@@ -1,0 +1,14 @@
+.products-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 40px; /* Space between Row 1 and Row 2 */
+  justify-content: center;
+  align-items: center;
+
+}
+
+.products-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 70px; /* Space between the 3 cards */
+}

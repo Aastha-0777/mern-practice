@@ -12,6 +12,22 @@ export const MyTable = (props) => {
                 }
             </tr>
         </thead>
+        <tbody>
+            {
+                props.data.map((row) => {
+                    console.log(row);
+                    return <tr>
+                        {
+                            props.cols.map((idx) => {
+                                return <td>
+                                    {row[idx]}
+                                </td>
+                            })
+                        }
+                    </tr>
+                })                
+            }
+        </tbody>
     </table>
   )
 }
