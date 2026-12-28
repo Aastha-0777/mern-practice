@@ -30,6 +30,7 @@ import { Table1 } from './components/Table1'
 import { Table2 } from './components/Table2'
 import { StdMang } from './components/StdMang'
 import { Grid } from './components/Grid'
+import { Books } from './components/Books'
 
 function App() {
 
@@ -55,6 +56,7 @@ function App() {
         <Route path='/table2' element={<Table2/>}></Route>
         <Route path='/studmanag' element={<StdMang/>}></Route>
         <Route path='/grid' element={<Grid/>}></Route>
+        <Route path='/books' element={<Books/>}></Route>
       </Routes>
     </div>
   );
