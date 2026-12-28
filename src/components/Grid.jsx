@@ -14,6 +14,12 @@ export const Grid = () => {
           <MyCard bgColor={'Yellow'} padding={'35px'}></MyCard>
           <MyCard bgColor={'Orange'} padding={'40px'}></MyCard>
         </div>
+
+        <div className="products-row">
+          <MyCard bgColor={'White'} padding={'20px'} fontColor={'black'}></MyCard>
+          <MyCard bgColor={'Green'} padding={'35px'}></MyCard>
+        </div>
+
     </div>
   )
 }
