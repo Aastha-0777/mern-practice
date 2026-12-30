@@ -1,10 +1,12 @@
 import { useState } from "react";
 import { MyTable } from "./MyTable"
 
-export const BooksList = (props) => {
-    var cols = Object.keys(props.list[0]);
-
+export const BooksList = ({bookList, setbookList}) => {
+    const cols = Object.keys(bookList.length > 0 && bookList[0]);
     const [isClicked, setisClicked] = useState(false);
+    const deleteHandler = (r) => {
+      setbookList(bookList.filter((b)=>b.id != r.id))
+    }
 
   return (
     <div style={{textAlign : 'center'}}>
@@ -13,7 +15,19 @@ export const BooksList = (props) => {
         <br /><br />
 
         {
-            isClicked && <MyTable cols={cols} data={props.list} class={'table table-hover table-bordered table-success'}></MyTable>
+            isClicked && 
+            <MyTable 
+              cols={cols} 
+              data={bookList} 
+              class={'table table-hover table-bordered table-success'} 
+              action={[
+              {
+                  lable: "Delete",
+                  class: "btn btn-danger",
+                  funName: deleteHandler,
+              },
+              ]}>
+            </MyTable>
         }
 
         {/* <MyTable cols={cols} data={props.list} class={'table table-hover table-bordered table-success'}></MyTable> */}

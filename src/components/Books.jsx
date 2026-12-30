@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { BooksList } from "./BooksList"
+import { CreateBook } from "./CreateBook";
 
 export const Books = () => {
   
@@ -72,7 +73,8 @@ export const Books = () => {
         <h1>Books</h1>
         <br />
 
-        <BooksList list={bookList}></BooksList>
+        <CreateBook bookList={bookList} setBookList={setBookList}></CreateBook>
+        <BooksList bookList={bookList} setBookList={setBookList}></BooksList>
 
     </div>
   )
