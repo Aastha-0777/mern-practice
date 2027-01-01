@@ -32,6 +32,7 @@ import { StdMang } from './components/StdMang'
 import { Grid } from './components/Grid'
 import { Books } from './components/Books'
 import { AddStudent } from './components/AddStudent'
+import { FormDemo1 } from './components/FormDemo1'
 
 function App() {
 
@@ -59,6 +60,7 @@ function App() {
         <Route path='/grid' element={<Grid/>}></Route>
         <Route path='/books' element={<Books/>}></Route>
         <Route path='/addStud' element={<AddStudent/>}></Route>
+        <Route path='/formDemo1' element={<FormDemo1/>}></Route>
       </Routes>
     </div>
   );

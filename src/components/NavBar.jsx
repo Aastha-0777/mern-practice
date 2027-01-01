@@ -26,6 +26,7 @@ export const NavBar = () => {
         <Link className='nav-link active' to={"/grid"}>Grid</Link>
         <Link className='nav-link active' to={"/books"}>Books</Link>
         <Link className='nav-link active' to={"/addStud"}>Add-Student</Link>
+        <Link className='nav-link active' to={"/formDemo1"}>Form-Demo-1</Link>
       </div>
     </div>
   </div>

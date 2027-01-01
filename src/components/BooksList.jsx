@@ -1,11 +1,11 @@
 import { useState } from "react";
 import { MyTable } from "./MyTable"
 
-export const BooksList = ({bookList, setbookList}) => {
+export const BooksList = ({bookList, setBookList}) => {
     const cols = Object.keys(bookList.length > 0 && bookList[0]);
     const [isClicked, setisClicked] = useState(false);
     const deleteHandler = (r) => {
-      setbookList(bookList.filter((b)=>b.id != r.id))
+      setBookList(bookList.filter((b)=>b.id != r.id))
     }
 
   return (
